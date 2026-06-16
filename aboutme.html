@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>อภิษิฐน์ มะสมัน</title>
+        
+        <link rel="stylesheet" href="./styles.css">
+        <link rel="icon" type="image/png" href="./images/TestAphisit.jpg">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+        
+        <script src="https://unpkg.com/lucide@latest"></script>
+    </head>
+    <body id="top">
+
+        <button class="theme-toggle-btn" id="themeToggle">
+            <i id="themeIcon" data-lucide="moon"></i>
+            <span id="themeText">Dark Mode</span>
+        </button>
+
+        <div class="container">
+            <header>
+                <img src="images/TestAphisit.jpg" alt="รูปโปรไฟล์ของ อภิษิฐน์ มะสมัน" width="140" height="140" />
+                <h1>อภิษิฐน์ มะสมัน</h1>
+                <h2>สาขาวิทยาการคอมพิวเตอร์ | มหาวิทยาลัยทักษิณ</h2>
+                <nav>
+                    <a href="#about"><i data-lucide="user"></i>เกี่ยวกับฉัน</a>
+                    <span class="nav-separator">|</span>
+                    <a href="#skills"><i data-lucide="code-2"></i>ทักษะ</a>
+                    <span class="nav-separator">|</span>
+                    <a href="#grades"><i data-lucide="graduation-cap"></i>ผลการเรียน</a>
+                    <span class="nav-separator">|</span>
+                    <a href="#contact"><i data-lucide="mail"></i>ติดต่อ</a>
+                </nav>
+            </header>
+            
+            <hr />
+
+            <main>
+                <section id="about">
+                    <h2><i data-lucide="user"></i>เกี่ยวกับฉัน</h2>
+                    <p>
+                        ฉันชื่อ <strong>อภิษิฐน์ มะสมัน</strong> นิสิตชั้นปีที่ 3 สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยทักษิณ รหัสนิสิต 6720210055
+                    </p>
+                    <p>
+                        ฉันสนใจด้าน <em>Web Development</em>, <em>Data Science</em> และ <em>ด้าน AI Model & AI Agentic</em>
+                    </p>
+                    <p>
+                        จุดเด่นของฉัน: <mark>เรียนรู้ไว มีความอดทนสูง ขยัน นักวางแผน นักตลกขบขัน</mark>
+                    </p>
+                    <address>
+                        <i data-lucide="mail" style="color: var(--accent)"></i> ติดต่อ: <a href="mailto:6720210055@tsu.ac.th">6720210055@tsu.ac.th</a>
+                    </address>
+                    <blockquote>
+                        <q>Code is like humor. When you have to explain it, it's bad.</q>
+                        <cite>&mdash; Cory House</cite>
+                    </blockquote>
+                </section>
+
+                <hr />
+
+                <section id="skills">
+                    <h2><i data-lucide="code-2"></i>ทักษะของฉัน</h2>
+                    <h3><i data-lucide="terminal"></i>ภาษาโปรแกรม</h3>
+                    <ul>
+                        <li>Next.js</li>
+                        <li>Angular.js</li>
+                        <li>React.js</li>
+                        <li>Python (AI & Data Science)</li>
+                        <li>Backend RESTful API</li>
+                    </ul>
+                    <h3><i data-lucide="cpu"></i>เครื่องมือและเทคโนโลยี</h3>
+                    <ul>
+                        <li>VS Code</li>
+                        <li>Git & GitHub</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>Linux Command Line</li>
+                        <li>MySQL</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+                </section>
+
+                <hr />
+
+                <section id="grades">
+                    <h2><i data-lucide="graduation-cap"></i>ผลการเรียน</h2>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>รหัสวิชา</th>
+                                    <th>ชื่อวิชา</th>
+                                    <th>หน่วยกิต</th>
+                                    <th>เกรด</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>0214321</td>
+                                    <td>Web Application Development</td>
+                                    <td>3</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>0214301</td>
+                                    <td>Database Systems</td>
+                                    <td>3</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td>0214311</td>
+                                    <td>Data Structures and Algorithms</td>
+                                    <td>3</td>
+                                    <td>A</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <hr />
+
+                <section id="contact">
+                    <h2><i data-lucide="send"></i>ติดต่อฉัน</h2>
+                    <form action="#" method="post">
+                        <label for="name">ชื่อ-นามสกุล</label>
+                        <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required />
+                        
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required />
+                        
+                        <label for="message">ข้อความ</label>
+                        <textarea id="message" name="message" rows="5" placeholder="เขียนข้อความถึงฉัน..."></textarea>
+                        
+                        <button type="submit"><i data-lucide="send"></i>ส่งข้อความ</button>
+                    </form>
+                    
+                    <div class="contact-links" style="text-align: center; margin-top: 24px;">
+                        <a href="https://github.com/[username]" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i> GitHub</a>
+                        <span style="color: var(--border-color)"> | </span>
+                        <a href="https://linkedin.com/in/[username]" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i> LinkedIn</a>
+                    </div>
+                </section>
+            </main>
+
+            <hr />
+
+            <footer>
+                <p>&copy; 2569 Aphisit Masaman | รายวิชา 0214321 Web Application Development</p>
+                <p style="margin-top: 8px;">
+                    <a href="https://github.com/[username]" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); text-decoration: none;">GitHub</a>
+                    | 
+                    <a href="mailto:6720210055@tsu.ac.th" style="color: var(--text-secondary); text-decoration: none;">6720210055@tsu.ac.th</a>
+                </p>
+                <a href="#top" class="back-to-top"><i data-lucide="arrow-up"></i> กลับขึ้นบน</a>
+            </footer>
+        </div>
+
+        <script>
+            // เปิดใช้งานไอคอน Lucide ในตอนเริ่มต้น
+            lucide.createIcons();
+
+            const toggleBtn = document.getElementById('themeToggle');
+            const themeIcon = document.getElementById('themeIcon');
+            const themeText = document.getElementById('themeText');
+            const htmlElement = document.documentElement;
+
+            toggleBtn.addEventListener('click', () => {
+                const currentTheme = htmlElement.getAttribute('data-theme');
+                let newTheme = 'light';
+
+                if (currentTheme === 'light') {
+                    newTheme = 'dark';
+                    themeText.textContent = 'Light Mode';
+                    // เปลี่ยนคุณสมบัติ data-lucide เป็นดวงอาทิตย์
+                    themeIcon.setAttribute('data-lucide', 'sun');
+                } else {
+                    themeText.textContent = 'Dark Mode';
+                    // เปลี่ยนคุณสมบัติ data-lucide เป็นดวงจันทร์
+                    themeIcon.setAttribute('data-lucide', 'moon');
+                }
+
+                htmlElement.setAttribute('data-theme', newTheme);
+                
+                // สั่งให้ Lucide วาดไอคอนใหม่หลังจากสลับธีม
+                lucide.createIcons();
+            });
+        </script>
+    </body>
+</html>
